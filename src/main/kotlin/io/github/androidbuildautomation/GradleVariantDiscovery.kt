@@ -1,7 +1,6 @@
 package io.github.androidbuildautomation
 
 import com.intellij.openapi.project.Project
-import org.jetbrains.plugins.gradle.action.GradleExecuteTaskAction.runGradle
 import java.io.File
 import java.util.concurrent.TimeUnit
 

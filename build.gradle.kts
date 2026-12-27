@@ -1,38 +1,42 @@
 
+import org.jetbrains.intellij.platform.gradle.TestFrameworkType
+
 plugins {
     id("org.jetbrains.kotlin.jvm") version "1.9.24"
-    id("org.jetbrains.intellij") version "1.17.4"
+    id("org.jetbrains.intellij.platform") version "2.2.1"
+    id("org.jetbrains.changelog") version "2.2.1"
 }
+
+group = "io.github.androidbuildautomation"
+version = "1.0.0"
 
 repositories {
     mavenCentral()
+
+    intellijPlatform {
+        defaultRepositories()
+    }
 }
 
 dependencies {
     testImplementation("junit:junit:4.13.2")
-}
 
-intellij {
-    version.set("193.6911.18")
-    type.set("IC")
-
-    // Android plugin APIs
-    plugins.set(listOf("android"))
-}
-
-tasks {
-    patchPluginXml {
-        sinceBuild.set("193")
+    intellijPlatform {
+        androidStudio("2022.3.1.18")
+        testFramework(TestFrameworkType.Platform)
     }
+}
 
-    withType<org.jetbrains.kotlin.gradle.tasks.KotlinCompile>().configureEach {
-        kotlinOptions {
-            jvmTarget = "1.8"
+intellijPlatform {
+    buildSearchableOptions = false
+
+    pluginConfiguration {
+        ideaVersion {
+            sinceBuild = "223"
         }
     }
 }
 
-java {
-    sourceCompatibility = JavaVersion.VERSION_1_8
-    targetCompatibility = JavaVersion.VERSION_1_8
+kotlin {
+    jvmToolchain(17)
 }
