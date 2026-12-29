@@ -2,6 +2,8 @@ package io.github.androidbuildautomation
 
 import com.intellij.openapi.project.Project
 import java.io.File
+import java.util.Locale
+import java.util.Locale.getDefault
 import java.util.concurrent.TimeUnit
 
 data class BuildVariant(
@@ -25,7 +27,7 @@ class GradleVariantDiscovery(private val project: Project) {
 
     private val isWindows: Boolean
         get() = System.getProperty("os.name")
-            .toLowerCase()
+            .lowercase(getDefault())
             .contains("win")
 
     private val gradleWrapper: File
@@ -67,7 +69,7 @@ class GradleVariantDiscovery(private val project: Project) {
             if (module != null) {
                 results.add(module)
             } else {
-                diagnostics.appendln("$modulePath: No variants detected")
+                diagnostics.appendLine("$modulePath: No variants detected")
             }
         }
 

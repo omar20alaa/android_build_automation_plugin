@@ -28,6 +28,8 @@ import java.io.File
 import java.nio.charset.StandardCharsets
 import java.nio.file.Files
 import java.nio.file.StandardCopyOption
+import java.util.Locale
+import java.util.Locale.getDefault
 import java.util.concurrent.CompletableFuture
 import java.util.concurrent.TimeUnit
 import javax.swing.BorderFactory
@@ -52,7 +54,7 @@ class MyToolWindowFactory : ToolWindowFactory {
     override fun createToolWindowContent(
         project: Project, toolWindow: ToolWindow
     ) {
-        val content = ContentFactory.SERVICE.getInstance().createContent(
+        val content = ContentFactory.getInstance().createContent(
             MyToolWindow(project).getContent(), null, false
         )
 
@@ -484,14 +486,14 @@ class MyToolWindowFactory : ToolWindowFactory {
         private fun getVariantGroups(): List<VariantGroup> {
 
             val duplicateVariantNames = apkFiles.groupBy {
-                it.flavorVariantName.toLowerCase()
+                it.flavorVariantName.lowercase(getDefault())
             }.filterValues { group ->
                 group.map { it.moduleName }.distinct().size > 1
             }.keys
 
             return apkFiles.groupBy {
                 val duplicate = duplicateVariantNames.contains(
-                    it.flavorVariantName.toLowerCase()
+                    it.flavorVariantName.lowercase(getDefault())
                 )
 
                 if (duplicate) {
@@ -1082,14 +1084,16 @@ class MyToolWindowFactory : ToolWindowFactory {
 
                 if (!apkDirectory.exists()) return@forEach
 
-                val normalizedVariant = variantName.toLowerCase().replace("-", "").replace("_", "")
+                val normalizedVariant =
+                    variantName.lowercase(getDefault()).replace("-", "").replace("_", "")
 
                 val matchingApks = apkDirectory.walkTopDown().filter { apk ->
                     apk.isFile && apk.extension.equals("apk", true)
                 }.filter { apk ->
 
                     val relativePath =
-                        apk.relativeTo(apkDirectory).parentFile?.path.orEmpty().toLowerCase()
+                        apk.relativeTo(apkDirectory).parentFile?.path.orEmpty()
+                            .lowercase(getDefault())
                             .replace("/", "").replace("\\", "").replace("-", "").replace("_", "")
 
                     relativePath.contains(normalizedVariant)
@@ -1129,7 +1133,8 @@ class MyToolWindowFactory : ToolWindowFactory {
 
             fun formatVariantName(value: String): String {
                 return value.replace(Regex("([a-z0-9])([A-Z])"), "$1_$2")
-                    .replace(Regex("[^A-Za-z0-9]+"), "_").trim('_').toLowerCase()
+                                .replace(Regex("[^A-Za-z0-9]+"), "_").trim('_')
+                    .lowercase(getDefault())
             }
 
             apkPanel.layout = BoxLayout(apkPanel, BoxLayout.Y_AXIS)
@@ -1264,14 +1269,14 @@ class MyToolWindowFactory : ToolWindowFactory {
                                 val absolutePath = item.file.absolutePath
 
                                 when {
-                                    System.getProperty("os.name").toLowerCase().contains("win") -> {
+                                    System.getProperty("os.name").lowercase(getDefault()).contains("win") -> {
 
                                         ProcessBuilder(
                                             "explorer.exe", "/select,", absolutePath
                                         ).start()
                                     }
 
-                                    System.getProperty("os.name").toLowerCase().contains("mac") -> {
+                                    System.getProperty("os.name").lowercase(getDefault()).contains("mac") -> {
 
                                         ProcessBuilder(
                                             "open", "-R", absolutePath
@@ -1414,7 +1419,7 @@ class MyToolWindowFactory : ToolWindowFactory {
                 )
             )
 
-            val isWindows = System.getProperty("os.name").toLowerCase().contains("win")
+            val isWindows = System.getProperty("os.name").lowercase(getDefault()).contains("win")
 
             val wrapper = File(
                 projectDirectory, if (isWindows) "gradlew.bat" else "gradlew"
