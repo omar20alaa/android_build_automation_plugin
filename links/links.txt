@@ -1,0 +1,1 @@
+plugins.jetbrains.com/plugin/37852-android-build-automation

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101d31"/>
+      <stop offset="1" stop-color="#07111f"/>
+    </linearGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#9bea62"/>
+      <stop offset="1" stop-color="#13bd70"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#dce7f3"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="8"/>
+      <feOffset dy="7"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".28"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- App icon background -->
+  <rect x="8" y="8" width="496" height="496" rx="112" fill="url(#bg)"/>
+
+  <!-- Android antennae and head -->
+  <g stroke="url(#green)" stroke-width="18" stroke-linecap="round">
+    <path d="M174 117 145 75"/>
+    <path d="M338 117 367 75"/>
+  </g>
+  <path d="M103 226c0-91 68-151 153-151s153 60 153 151v12H103z" fill="url(#green)"/>
+  <circle cx="191" cy="158" r="13" fill="#091525"/>
+  <circle cx="321" cy="158" r="13" fill="#091525"/>
+
+  <!-- Android body and arms -->
+  <rect x="103" y="252" width="306" height="181" rx="34" fill="url(#green)"/>
+  <rect x="43" y="253" width="48" height="143" rx="24" fill="url(#green)"/>
+  <rect x="421" y="253" width="48" height="143" rx="24" fill="url(#green)"/>
+
+  <!-- Automation gear -->
+  <g filter="url(#shadow)" transform="translate(218 326)">
+    <path d="M0-101 23-101 32-82 51-74 70-84 86-68 77-48 85-29 105-20 105 3 85 12 77 31 86 51 70 67 51 58 32 66 23 86 0 86-9 66-28 58-47 67-63 51-54 31-62 12-82 3-82-20-62-29-54-48-63-68-47-84-28-74-9-82z"
+      fill="url(#paper)" stroke="#c9d7e7" stroke-width="4" stroke-linejoin="round"/>
+    <circle r="52" fill="#0c1a2b"/>
+    <path d="m-25 24 47-47 14 14-47 47-19 5z" fill="#e7eef7"/>
+    <path d="m18-28 14-14 24 24-14 14z" fill="#ffffff"/>
+  </g>
+
+  <!-- Forward/build arrow -->
+  <g filter="url(#shadow)">
+    <path d="M300 278h76v-27l69 69-69 69v-27h-76z" fill="url(#green)"/>
+    <path d="M305 303h54" stroke="#dce7f3" stroke-width="11" stroke-linecap="round" opacity=".85"/>
+    <path d="M305 326h42" stroke="#dce7f3" stroke-width="11" stroke-linecap="round" opacity=".65"/>
+  </g>
+
+  <!-- APK document -->
+  <g filter="url(#shadow)">
+    <path d="M221 354h91l49 49v93a20 20 0 0 1-20 20H221a20 20 0 0 1-20-20V374a20 20 0 0 1 20-20z" fill="url(#paper)"/>
+    <path d="M312 354v31a18 18 0 0 0 18 18h31" fill="#c5d4e5"/>
+    <g transform="translate(271 424)" fill="#22bf70">
+      <path d="M-30-9a30 30 0 0 1 60 0z"/>
+      <rect x="-25" y="-7" width="50" height="40" rx="8"/>
+      <rect x="-39" y="-5" width="10" height="32" rx="5"/>
+      <rect x="29" y="-5" width="10" height="32" rx="5"/>
+      <path d="m-16-30-8-11m40 11 8-11" stroke="#22bf70" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="-10" cy="-18" r="3" fill="#fff"/>
+      <circle cx="10" cy="-18" r="3" fill="#fff"/>
+    </g>
+    <text x="271" y="486" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="800" letter-spacing="1" fill="#101d31">APK</text>
+  </g>
+</svg>

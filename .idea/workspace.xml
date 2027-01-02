@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="NONE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="df89b35f-1ca4-46bc-a0c6-f510b9783f9b" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.github/ISSUE_TEMPLATE/bug_report.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.github/ISSUE_TEMPLATE/config.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.github/ISSUE_TEMPLATE/feature_request.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.github/dependabot.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.github/readme/draft-release.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.github/readme/get-from-version-control.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.github/readme/intellij-platform-plugin-template-dark.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.github/readme/intellij-platform-plugin-template-light.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.github/readme/intellij-platform-plugin-template.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.github/readme/project-structure-sdk.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.github/readme/qodana.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.github/readme/run-debug-configurations.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.github/readme/run-logs.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.github/readme/settings-secrets.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.github/readme/ui-testing.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.github/readme/use-this-template.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.github/template-cleanup/.github/dependabot.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.github/template-cleanup/CHANGELOG.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.github/template-cleanup/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.github/template-cleanup/gradle.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.github/workflows/build.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.github/workflows/release.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.github/workflows/template-cleanup.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.github/workflows/template-verify.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/gradle.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/icon.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.run/Run Plugin.run.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.run/Run Tests.run.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.run/Run Verifications.run.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CHANGELOG.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CODE_OF_CONDUCT.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/LICENSE" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build.gradle.kts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle/wrapper/gradle-wrapper.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle/wrapper/gradle-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradlew" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradlew.bat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/local.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/settings.gradle.kts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/kotlin/io/github/androidbuildautomation/GradleVariantDiscovery.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/kotlin/io/github/androidbuildautomation/PaxAuthentication.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/kotlin/io/github/androidbuildautomation/PaxSigningService.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/kotlin/io/github/androidbuildautomation/signing.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/kotlin/io/github/androidbuildautomation/template/services/MyProjectService.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/kotlin/io/github/androidbuildautomation/template/toolWindow/MyToolWindowFactory.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/META-INF/plugin.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/META-INF/pluginIcon.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/messages/MyBundle.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/testData/rename/foo.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/testData/rename/foo_after.xml" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "omar20alaa"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/omar20alaa/android_build_automation_plugin.git",
+    "accountId": "6a2b5b6f-0658-4c12-8b9c-6186878ae78f"
+  }
+}]]></component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "customColor": "42afb6c1",
+  "associatedIndex": 7
+}]]></component>
+  <component name="ProjectId" id="3OEijSxbJln4mVJHgD5fDkAgCeU" />
+  <component name="ProjectViewState">
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "CidrDebugProfileConversion": "true",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "cf.first.check.clang-format": "false",
+    "cidr.known.project.marker": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true"
+  }
+}]]></component>
+  <component name="RunManager" selected="Gradle.Run Plugin" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="df89b35f-1ca4-46bc-a0c6-f510b9783f9b" name="Changes" comment="" />
+      <created>1798715262230</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1798715262230</updated>
+    </task>
+    <servers />
+  </component>
+</project>
